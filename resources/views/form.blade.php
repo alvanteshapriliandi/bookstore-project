@@ -136,7 +136,7 @@
         <h1 class="title">Buat Account Baru</h1>
         <p class="subtitle">Isi data di bawah untuk melanjutkan proses pendaftaran.</p>
 
-        <form action="{{ route('register') }}" method="post">
+        <form action="{{ route('form.register') }}" method="post">
             @csrf
 
             <div class="grid">
